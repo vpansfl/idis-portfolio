@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>영상 · 오동욱 콘텐츠 기획 포트폴리오</title><meta name="description" content="영상마다 = 누구용 · 어느 채널 · 길이 · 기획 의도 · 도구.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>*{box-sizing:border-box;margin:0;padding:0}
+:root{--t:#00a2b9;--td:#007f91;--d:#1f2a2f;--ink:#222;--sub:#4f5b62;--line:#e1e6e8;--bg:#f4f6f7;--hl:#d4f3f7}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;font-size:18px;line-height:1.7;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,video{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{font-weight:800;font-size:17px;white-space:nowrap;text-decoration:none}.brand i{font-style:normal;color:var(--t)}
+header nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto}header nav::-webkit-scrollbar{display:none}
+header nav a{white-space:nowrap;text-decoration:none;font-size:15.5px;font-weight:600;color:var(--sub);padding:8px 12px;border-radius:8px}
+header nav a:hover{background:var(--bg);color:var(--ink)}header nav a.on{background:var(--t);color:#fff}
+.hero{background:var(--d);color:#fff;padding:72px 0 64px}
+.hero .k{color:#8ee2ec;font-weight:700;font-size:16px;letter-spacing:.02em}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.25;letter-spacing:-.025em;margin:10px 0 18px;font-weight:800}
+h1 em{font-style:normal;color:#5fd6e6}
+.hero p.lead{font-size:19px;color:#d9eef1;max-width:760px}
+.see{margin-top:30px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:20px 24px;max-width:760px}
+.see b{display:block;font-size:15px;color:#8ee2ec;margin-bottom:8px;letter-spacing:.04em}
+.see ol{list-style:none;display:grid;gap:6px}.see a{text-decoration:none;color:#fff;font-size:17.5px;display:flex;gap:12px}.see a span{color:#5fd6e6;font-weight:800;min-width:26px}.see a:hover{text-decoration:underline}
+section{padding:88px 0;border-bottom:1px solid var(--line)}section.alt{background:var(--bg)}
+.sk{font-size:15px;font-weight:800;color:var(--t);letter-spacing:.06em;margin-bottom:6px}
+h2{overflow-wrap:anywhere;font-size:clamp(26px,3.6vw,36px);line-height:1.3;letter-spacing:-.02em;margin-bottom:12px;font-weight:800}
+h2 mark{background:none;color:var(--td);padding:0}.hero mark,.dark mark,[class*=dark] h2 mark{background:none;color:#5FD6E6}
+h3{font-size:22px;line-height:1.4;margin-bottom:8px;font-weight:800}
+.lede{font-size:19px;color:var(--sub);margin-bottom:36px;max-width:780px}
+.grid{display:grid;gap:22px}.c2{grid-template-columns:repeat(2,1fr)}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}.c5{grid-template-columns:repeat(5,1fr)}
+.box{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:26px 28px}
+section.alt .box{border-color:#dde3e6}
+.num{font-size:44px;font-weight:800;color:var(--td);line-height:1.1;letter-spacing:-.02em;font-family:Pretendard,system-ui}
+.num small{font-size:20px;color:var(--sub);font-weight:700;margin-left:4px}
+.box .lab{font-weight:800;font-size:19px;margin-top:8px}.box p{color:var(--sub);font-size:17px;margin-top:4px}
+ul.dash{list-style:none;display:grid;gap:8px}ul.dash li{padding-left:22px;position:relative}ul.dash li::before{content:"";position:absolute;left:4px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--t)}
+.per .tag{display:inline-block;background:var(--t);color:#fff;font-weight:800;border-radius:6px;padding:2px 10px;font-size:15px}
+.per h3{margin:12px 0 2px}.per .age{color:var(--sub);font-size:15.5px}
+.per dl{margin-top:16px;display:grid;gap:14px}.per dt{font-size:14.5px;font-weight:800;color:#7a868d;letter-spacing:.04em}.per dd{font-size:17px}.per dd.kpi{color:var(--td);font-weight:800}
+.why{margin-top:10px;font-size:15.5px;color:var(--sub);background:var(--bg);border-radius:8px;padding:10px 14px}
+.band{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:stretch;margin-top:30px}
+.band>div{border-radius:14px;padding:22px 26px;font-size:18.5px}.band .p{background:var(--bg)}.band .s{background:var(--d);color:#fff}
+.band b{display:block;font-size:14.5px;letter-spacing:.06em;color:#7a868d;margin-bottom:4px}.band .s b{color:#5fd6e6}.band i{font-style:normal;font-size:30px;color:var(--t);align-self:center}
+.steps{display:grid;gap:14px}.step{display:grid;grid-template-columns:150px 1fr;gap:20px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:20px 24px;align-items:start}
+.step .st{font-weight:800;color:var(--td);font-size:19px}.step .st small{display:block;color:var(--sub);font-weight:600;font-size:14.5px}
+.step .msg{font-size:20px;font-weight:800}.step .ch{color:var(--sub);font-size:16.5px;margin-top:4px}
+.flag{display:inline-block;background:#fff4d6;border:1.5px solid #f2b705;color:#6b5000;font-weight:800;border-radius:8px;padding:6px 14px;font-size:16px;margin-bottom:22px}
+figure{margin:0;background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+figure>a{display:block;background:#f0f3f4}figure img,figure video{width:100%;display:block}
+figure.crop img{aspect-ratio:4/3;object-fit:cover;object-position:top}
+figcaption{padding:16px 20px 20px;font-size:16.5px;color:var(--sub)}figcaption b{display:block;color:var(--ink);font-size:18.5px;margin-bottom:2px}
+.for{display:inline-block;font-size:13.5px;font-weight:800;color:var(--td);background:var(--hl);border-radius:5px;padding:1px 8px;margin-bottom:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--t);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:800;font-size:17px;margin:6px 8px 6px 0}.btn.d{background:var(--d)}.btn:hover{filter:brightness(1.08)}
+.big a{display:grid;grid-template-columns:72px 1fr 260px;gap:24px;align-items:center;text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px 26px;transition:.15s}
+.big a:hover{border-color:var(--t);box-shadow:0 10px 30px rgba(0,60,70,.08);transform:translateY(-2px)}
+.big .n{font-size:34px;font-weight:800;color:var(--t)}.big h3{font-size:24px;margin:0}.big p{color:var(--sub);font-size:17px}.big .key{display:block;font-weight:800;color:var(--td);font-size:17px;margin-top:4px}
+.big a>*{min-width:0}.big img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.chart{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:22px 24px}.chart h3{font-size:19px}.chart .cv{position:relative;height:300px}
+.pipe{display:grid;gap:14px}.pipe .box{display:grid;grid-template-columns:60px 1fr 1fr;gap:20px;align-items:start}.pipe .no{font-size:30px;font-weight:800;color:var(--t)}
+.pipe .tool{font-weight:800;color:var(--td)}.pipe .w{color:var(--sub);font-size:16.5px}
+.tests .box{display:grid;grid-template-columns:1fr 1fr;gap:20px}.tests .x{text-decoration:line-through;color:#a33}.tests .y{color:var(--td);font-weight:700}
+footer{padding:44px 0;color:#6b777d;font-size:15px;line-height:1.6}
+@media(max-width:900px){
+ body{font-size:17px}.c3,.c4{grid-template-columns:1fr 1fr}.c5{grid-template-columns:repeat(3,1fr)}.c2{grid-template-columns:1fr}
+ section{padding:60px 0}.hero{padding:52px 0 46px}
+ .big a{grid-template-columns:48px 1fr}.big img{grid-column:1/-1}
+ .step{grid-template-columns:1fr;gap:6px}.pipe .box{grid-template-columns:44px 1fr}.pipe .box .w{grid-column:2}
+ .band{grid-template-columns:1fr}.band i{transform:rotate(90deg);justify-self:center}
+ .tests .box{grid-template-columns:1fr}.brand span{display:none}
+}
+@media(max-width:560px){.c3,.c4{grid-template-columns:1fr}.c5{grid-template-columns:1fr 1fr}.big img{max-height:180px}h1{font-size:30px}.per-g{grid-template-columns:1fr!important}.num{font-size:38px}header .wrap{gap:12px}.wrap{padding:0 18px}}
+</style><style>.vmeta{margin-top:8px;font-size:15.5px;gap:4px}.vg video{max-height:640px}.yt{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000}.yt img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:.2s}.yt:hover img{opacity:1;transform:scale(1.02)}.yt span{position:absolute;inset:0;margin:auto;width:68px;height:48px;border-radius:12px;background:rgba(220,0,0,.9);color:#fff;display:grid;place-items:center;font-size:22px}</style></head><body>
+<header><div class="wrap"><a class="brand" href="index.html">오동욱 <i>·</i> <span>콘텐츠 기획 포트폴리오</span></a><nav aria-label="사이트"><a href="index.html">홈</a><a href="deck.html">기획서</a><a href="plan.html">기획 · 분석</a><a href="proposal.html">제안서</a><a href="channels.html">채널 콘텐츠</a><a href="video.html" class=on aria-current=page>영상</a><a href="landing/index.html">랜딩</a><a href="nova.html">NOVA</a><a href="automation.html">자동화</a><a href="works.html">다른 작업</a></nav></div></header>
+<div class="hero"><div class="wrap"><p class="k">영상 콘텐츠</p><h1>기획부터 편집까지<br><em>영상 콘텐츠</em></h1><p class="lead">영상마다 = 누구용 · 어느 채널 · 길이 · 기획 의도 · 도구.</p>
+<div class="see"><b>이 페이지에서 볼 것</b><ol><li><a href="#cps"><span>01</span>클라우드 주차 3D 설명 영상 · 세로 릴스</a></li><li><a href="#nova"><span>02</span>NOVA 비교 체험 숏폼</a></li><li><a href="#or"><span>03</span>수술실 CCTV 숏폼 실사 · 3D</a></li><li><a href="#own"><span>04</span>직접 촬영 · 편집한 작품</a></li></ol></div></div></div><main><section id="cps"><div class="wrap"><p class="sk">클라우드 주차</p><h2>3D로 보여 주는 <mark>30초 사용 흐름</mark></h2><div class="grid c2 vg"><figure><video src="video/cps_3d_explainer.mp4" poster="img/cps_3d_explainer_poster.webp" controls playsinline preload="metadata" style="aspect-ratio:16/9;background:#000"></video><figcaption><span class="for">P1 관리소장 · P3 파트너</span><b>클라우드 주차 3D 설명 영상 (16:9)</b>
+<ul class="dash vmeta"><li>채널 = 유튜브 · 제안 미팅 화면</li><li>길이 = 19초</li><li>기획 의도 = 번호 인식 → 차단기 열림 → 앱 등록을 한 화면 흐름으로</li><li>도구 = Blender · ffmpeg</li></ul></figcaption></figure><figure><video src="video/cps_3d_reels.mp4" poster="img/cps_3d_reels_poster.webp" controls playsinline preload="metadata" style="aspect-ratio:9/16;object-fit:cover;background:#000"></video><figcaption><span class="for">P2 입주민 30–40대</span><b>클라우드 주차 3D 세로 릴스 (9:16)</b>
+<ul class="dash vmeta"><li>채널 = 인스타 릴스 · 쇼츠</li><li>길이 = 19초</li><li>기획 의도 = 고민 장면 3초 안에 → 해결 → 저장 유도</li><li>도구 = Blender · ffmpeg</li></ul></figcaption></figure></div></div></section><section id="nova" class=alt><div class="wrap"><p class="sk">NOVA</p><h2>밤에도 보이는지 <mark>나란히 비교</mark></h2><div class="grid c3"><figure><video src="video/nova_compare_short.mp4" poster="img/nova_vposter.webp" controls playsinline preload="metadata" style="aspect-ratio:9/16;object-fit:cover;background:#000"></video><figcaption><span class="for">파트너 · 매장 고객</span><b>NOVA 비교 체험 숏폼</b>
+<ul class="dash vmeta"><li>채널 = 유튜브 쇼츠 · 릴스 · 파트너 영업</li><li>길이 = 25초</li><li>기획 의도 = 공식 좌우 비교 영상 → 세로 위아래 비교로 '밤에 보임' 체감</li><li>도구 = ffmpeg · Python</li></ul></figcaption></figure></div></div></section><section id="or"><div class="wrap"><p class="sk">수술실 CCTV (이전 주제)</p><h2>같은 원고 · <mark>실사와 3D 두 버전</mark></h2><div class="grid c3"><figure><video src="video/or_real.mp4" poster="img/or_real_poster.webp" controls playsinline preload="metadata" style="aspect-ratio:9/16;object-fit:cover;background:#000"></video><figcaption><span class="for">환자 · 보호자</span><b>수술실 CCTV 촬영 요청 숏폼 — 실사</b>
+<ul class="dash vmeta"><li>채널 = 유튜브 쇼츠 · 인스타 릴스</li><li>길이 = 25초</li><li>기획 의도 = 의료법상 '촬영 요청' 권리를 30초 안에 — 요청 방법 · 보관 기간</li><li>도구 = Pixabay 실사 · ffmpeg</li></ul></figcaption></figure><figure><video src="video/or_3d.mp4" poster="img/or_3d_poster.webp" controls playsinline preload="metadata" style="aspect-ratio:9/16;object-fit:cover;background:#000"></video><figcaption><span class="for">환자 · 보호자</span><b>수술실 CCTV 촬영 요청 숏폼 — 3D</b>
+<ul class="dash vmeta"><li>채널 = 유튜브 쇼츠 · 인스타 릴스</li><li>길이 = 25초</li><li>기획 의도 = 의료법상 '촬영 요청' 권리를 30초 안에 — 요청 방법 · 보관 기간</li><li>도구 = Blender · ffmpeg</li></ul></figcaption></figure></div></div></section><section id="own" class=alt><div class="wrap"><p class="sk">직접 촬영 · 편집</p><h2>고교 영상 전공 · <mark>공연 촬영 7편</mark></h2><p class=lede>유튜브 공개 영상 · 촬영 · 편집 본인</p><div class="grid c2"><figure><a class="yt" href="https://www.youtube.com/watch?v=NuWLOeV7nvM" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [FHD] 제 88회 춘향제 뮤지컬 &#x27;춘향&#x27; - 남원국악예술고등학교"><img src="https://i.ytimg.com/vi/NuWLOeV7nvM/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[FHD] 제 88회 춘향제 뮤지컬 &#x27;춘향&#x27; - 남원국악예술고등학교</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 1시간 1분 · 조회 17,968회 · 2018-06</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=meISjWb-mp0" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [4K] 제 16회 로뎀나무 찬양예배 -다니엘의 기도-"><img src="https://i.ytimg.com/vi/meISjWb-mp0/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[4K] 제 16회 로뎀나무 찬양예배 -다니엘의 기도-</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 50분 21초 · 조회 3,223회 · 2018-09</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=qPhZWIDk20g" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [4K] 제 16회 로뎀나무 찬양예배  -경배와 찬양 / 에스더 : 죽으면 죽으리라-"><img src="https://i.ytimg.com/vi/qPhZWIDk20g/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[4K] 제 16회 로뎀나무 찬양예배  -경배와 찬양 / 에스더 : 죽으면 죽으리라-</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 59분 53초 · 조회 3,520회 · 2018-09</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=a9D5cVWTNws" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [4K] 제 26회 흥부제 남원국악예술고등학교"><img src="https://i.ytimg.com/vi/a9D5cVWTNws/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[4K] 제 26회 흥부제 남원국악예술고등학교</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 1시간 28분 · 조회 4,326회 · 2018-11</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=cEITYNKKOfo" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [FHD] 제 89회 춘향제 뮤지컬 &#x27;춘향&#x27; 공연1 - 남원국악예술고등학교"><img src="https://i.ytimg.com/vi/cEITYNKKOfo/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[FHD] 제 89회 춘향제 뮤지컬 &#x27;춘향&#x27; 공연1 - 남원국악예술고등학교</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 1시간 26분 · 조회 4,744회 · 2019-05</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=5Zn_Co78TdY" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [FHD] 제 89회 춘향제 뮤지컬 &#x27;춘향&#x27; 공연2 - 남원국악예술고등학교"><img src="https://i.ytimg.com/vi/5Zn_Co78TdY/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[FHD] 제 89회 춘향제 뮤지컬 &#x27;춘향&#x27; 공연2 - 남원국악예술고등학교</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 1시간 28분 · 조회 9,511회 · 2019-06</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=BStiu7LNmS0" target="_blank" rel="noopener" aria-label="유튜브에서 보기: [FHD] 제 17회 로뎀나무 찬양예배 -요나와 바다-"><img src="https://i.ytimg.com/vi/BStiu7LNmS0/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">공연 촬영 · 편집</span><b>[FHD] 제 17회 로뎀나무 찬양예배 -요나와 바다-</b><ul class="dash vmeta"><li>채널 = 유튜브 (남원국악예술고등학교)</li><li>길이 = 41분 17초 · 조회 3,221회 · 2019-09</li></ul></figcaption></figure><figure><a class="yt" href="https://www.youtube.com/watch?v=Z2uLDAv8550" target="_blank" rel="noopener" aria-label="유튜브에서 보기: 명품버스 타고~ 춤으로 도올자~ 전주 한바퀴 (2017.9.28)"><img src="https://i.ytimg.com/vi/Z2uLDAv8550/hqdefault.jpg" alt="" loading="lazy"><span>▶</span></a>
+<figcaption><span class="for">행사 영상 촬영 · 편집</span><b>명품버스 타고~ 춤으로 도올자~ 전주 한바퀴 (2017.9.28)</b><ul class="dash vmeta"><li>채널 = 유튜브 (Yu Jin Jeong)</li><li>길이 = 4분 33초 · 조회 402회 · 2017-11</li></ul></figcaption></figure></div></div></section></main>
+<footer><div class="wrap">오동욱 · 아이디스 국내사업 콘텐츠 기획(신입) 지원 포트폴리오<br>제품 사실 문장 = 아이디스 클라우드 주차 관제 · NOVA 공식 페이지 기준 · 개인 포트폴리오용 시안 (아이디스 공식 자료 아님)</div></footer>
+<script>document.querySelector('header nav a.on')?.scrollIntoView({inline:'center',block:'nearest'})</script><script src="chatbot.js" defer></script></body></html>
