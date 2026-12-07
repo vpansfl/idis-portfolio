@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아파트 주차 출입 — 클라우드 주차 관제 (포트폴리오 시안)</title>
+<meta name="description" content="경비실 호출 대신 입주민 앱으로 방문차량을 미리 등록. 포트폴리오용 프로모션 페이지 시안.">
+<style>
+:root{--t:#00a2b9;--d:#101a1e;--ink:#1c1c1a;--sub:#5b6770;--line:#dfe5e7;--bg:#f5f5f7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--ink);word-break:keep-all;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px}
+header img{height:22px}
+header nav{display:flex;gap:22px;font-size:15px;color:var(--sub)}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--t)}
+.cta-s{margin-left:auto;background:#273238;color:#fff;text-decoration:none;padding:9px 16px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap}
+.hero{background:var(--d);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .k{color:#8ee2ec;font-weight:700;font-size:15px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.15;margin:12px 0 18px;letter-spacing:-.02em}
+.hero h1 span{color:#5fd6e6}
+.hero p{color:#cfe7ea;font-size:18px}
+.hero img{width:100%;border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.btn{display:inline-block;margin-top:28px;background:var(--t);color:#fff;text-decoration:none;padding:14px 26px;border-radius:4px;font-weight:700;font-size:17px;border:0;cursor:pointer}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;margin-bottom:8px}
+.lead{color:var(--sub);margin-bottom:30px}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pain{border:1.5px solid var(--line);border-radius:10px;padding:24px}
+.pain b{font-size:15px;color:var(--t)}
+.pain q{display:block;font-size:20px;font-weight:700;margin:8px 0 10px;quotes:"“" "”"}
+.pain p{color:var(--sub)}
+.demo{background:var(--bg)}
+.demo .wrap{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:center}
+.steps-l{list-style:none;counter-reset:s}
+.steps-l li{counter-increment:s;padding:14px 0 14px 52px;position:relative;border-bottom:1px solid var(--line);color:var(--sub)}
+.steps-l li::before{content:counter(s);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;background:#dfe5e7;display:grid;place-items:center;font-weight:700;color:#fff}
+.steps-l li.on{color:var(--ink);font-weight:700}
+.steps-l li.on::before{background:var(--t)}
+.phone{width:340px;height:640px;border:12px solid #1c1c1a;border-radius:44px;background:#fff;overflow:hidden;position:relative;margin:0 auto;box-shadow:0 20px 50px rgba(0,0,0,.15)}
+.scr{position:absolute;inset:0;padding:28px 22px;display:none;flex-direction:column}
+.scr.on{display:flex}
+.scr h3{font-size:20px;margin:6px 0 16px}
+.scr label{font-size:13px;color:var(--sub);margin-top:10px}
+.scr input{font:inherit;font-size:18px;padding:12px;border:1.5px solid var(--line);border-radius:8px;margin-top:4px}
+.scr .btn{margin-top:auto;text-align:center;width:100%}
+.err{color:#d13c2b;font-size:13px;min-height:20px;margin-top:6px}
+.ok{width:72px;height:72px;border-radius:50%;background:var(--t);color:#fff;display:grid;place-items:center;font-size:40px;margin:40px auto 16px}
+.center{text-align:center}
+.gate{position:relative;height:190px;margin:24px 0;background:linear-gradient(#e9eef0,#cfd8dc);border-radius:10px;overflow:hidden}
+.post{position:absolute;left:30px;bottom:30px;width:26px;height:90px;background:#273238;border-radius:4px}
+.arm{position:absolute;left:43px;bottom:100px;width:230px;height:14px;background:repeating-linear-gradient(90deg,#e04f3a 0 24px,#fff 24px 48px);border-radius:7px;transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.5,0,.2,1)}
+.gate.open .arm{transform:rotate(-80deg)}
+.car{position:absolute;right:-120px;bottom:18px;width:110px;height:44px;background:#00a2b9;border-radius:12px 22px 6px 6px;transition:right 1.6s ease-in 1s}
+.gate.open .car{right:calc(100% + 10px)}
+.plate{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:#fff;border:2px solid #1c1c1a;border-radius:4px;padding:2px 10px;font-weight:700;font-size:14px}
+.small{font-size:12px;color:var(--sub)}
+.check{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.check fieldset{border:0}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:22px;height:22px;accent-color:var(--t);margin-top:2px;flex:none}
+.score{background:var(--d);color:#fff;border-radius:12px;padding:30px;position:sticky;top:90px}
+.score b{font-size:64px;font-family:Karla,system-ui;color:#5fd6e6;line-height:1}
+.bar{height:12px;background:#2c3a40;border-radius:6px;margin:16px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--t);transition:width .4s}
+.score p{color:#cfe7ea}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:15px}
+thead th:nth-child(2){background:#eceff1}
+thead th:nth-child(3){background:var(--t);color:#fff}
+td:nth-child(2){color:#7a868d}
+td:nth-child(3){font-weight:700;background:#effafc}
+.tbl{overflow-x:auto}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 4px;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--t);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 4px 18px;color:#00808f;font-weight:600}
+.cta{background:var(--t);color:#fff;text-align:center}
+.cta h2{color:#fff}
+.cta a.tel{display:inline-block;margin-top:18px;font-size:clamp(30px,5vw,48px);font-weight:800;text-decoration:none;font-family:Karla,system-ui}
+footer{padding:26px 0;font-size:12px;color:#8a959b;background:#f0f2f3}
+@media (max-width:860px){
+ header nav{display:none}
+ .hero .wrap,.demo .wrap,.check{grid-template-columns:1fr}
+ .pains{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .phone{transform:scale(.92)}
+}
+@media (prefers-reduced-motion:reduce){.arm,.car,.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/idis_logo.png" alt="IDIS"><nav aria-label="페이지 안"><a href="#pain">고민</a><a href="#demo">30초 등록</a><a href="#check">도입 점검</a><a href="#cmp">비교</a><a href="#faq">FAQ</a></nav><a class="cta-s" href="#contact">기술상담</a></div></header>
+<main>
+<section class="hero" aria-labelledby="h1"><div class="wrap"><div>
+<p class="k">아파트 · 공동주택 주차 출입</p>
+<h1 id="h1">경비실 호출 대신,<br><span>입주민 앱으로 <span style="white-space:nowrap">미리 등록</span></span></h1>
+<p>번호 인식률 99% 이상 · 인식 속도 1초 이내<br>입주민 앱은 무료로 내려받음</p>
+<a class="btn" href="#demo">30초 등록 체험하기</a></div>
+<img src="img/kr_cps_scene_c.jpg" alt="아파트 주차장 입구 차단기와 진입하는 차량 (이미지: 아이디스)"></div></section>
+
+<section id="pain" aria-labelledby="hp"><div class="wrap">
+<h2 id="hp">입주민 · 관리사무소의 고민 3가지</h2><p class="lead">아파트 주차 글 2,449건 분류 결과 상위 3개 (네이버 지식iN · 카페 · 블로그)</p>
+<div class="pains">
+<article class="pain"><b>방문차량 25%</b><q>방문차 등록, 휴대폰으로 미리 못 하나요?</q><p>→ 입주민 앱에서 날짜 · 차 번호 미리 등록</p></article>
+<article class="pain"><b>정기권 · 입주차량 20%</b><q>입주 차량 바뀔 때마다 관리사무소에 가야 해요</q><p>→ 관리자 웹에서 세대별 차량 관리</p></article>
+<article class="pain"><b>경비실 호출 20%</b><q>게이트에서 경비실 연결하고 기다려요</q><p>→ 등록 차는 번호 인식 후 바로 입차</p></article>
+</div></div></section>
+
+<section id="demo" class="demo" aria-labelledby="hd"><div class="wrap"><div>
+<h2 id="hd">방문차량 등록 30초</h2><p class="lead">휴대폰 화면을 직접 눌러 보세요. (체험용 화면 · 실제 앱 화면 아님)</p>
+<ol class="steps-l" id="sl"><li class="on">손님 차 번호 입력</li><li>방문 날짜 확인 · 등록</li><li>그날 차단기가 번호를 읽고 열림</li></ol>
+<p class="small" style="margin-top:14px">같은 차 번호는 중복 등록 불가 · 앱 없는 손님은 입구에서 보안실 호출 → 영상 확인 후 개방</p></div>
+<div class="phone" role="group" aria-label="방문차량 등록 체험">
+<div class="scr on" id="s1"><p class="small">IDIS클라우드주차-입주민</p><h3>방문차량 등록</h3>
+<label for="pl">차 번호</label><input id="pl" placeholder="예) 12가 3456" autocomplete="off" inputmode="text">
+<label for="dt">방문 날짜</label><input id="dt" type="date">
+<p class="err" id="er" aria-live="polite"></p>
+<button class="btn" id="b1">등록하기</button></div>
+<div class="scr" id="s2"><div class="ok" aria-hidden="true">✓</div><h3 class="center">등록 완료</h3><p class="center" id="sm"></p>
+<p class="small center" style="margin-top:10px">등록한 날 입구에서 번호 인식 → 자동 입차</p>
+<button class="btn" id="b2">방문 날 입구 보기</button></div>
+<div class="scr" id="s3"><h3>입구 차단기</h3><div class="gate" id="gt"><span class="plate" id="pp"></span><div class="post"></div><div class="arm"></div><div class="car"></div></div>
+<p class="center" id="gm" aria-live="polite">번호 인식 중…</p><button class="btn" id="b3">처음부터 다시</button></div>
+</div></div></section>
+
+<section id="check" aria-labelledby="hc"><div class="wrap">
+<h2 id="hc">도입 전 점검표</h2><p class="lead">우리 단지가 준비된 정도를 바로 확인</p>
+<div class="check"><fieldset id="cl"><legend class="small" style="margin-bottom:6px">해당하는 항목 체크</legend>
+<label><input type="checkbox">관리사무소에 500Mbps 이상 인터넷 연결 가능</label>
+<label><input type="checkbox">입구 · 출구 차로 수와 위치 파악</label>
+<label><input type="checkbox">입주 차량 · 정기권 명단 정리</label>
+<label><input type="checkbox">방문차량 등록 규칙(시간 · 대수) 관리규약 확인</label>
+<label><input type="checkbox">앱 사용이 어려운 입주민 · 손님 대응 방법 결정</label>
+<label><input type="checkbox">입주민 안내 채널(게시판 · 밴드 · 아파트 앱) 확보</label>
+<label><input type="checkbox">전기차 충전구역 운영 기준 확인</label>
+<label><input type="checkbox">입주자대표회의 의결 일정 확인</label></fieldset>
+<div class="score" aria-live="polite"><p>준비도</p><b id="sc">0</b><b style="font-size:28px"> / 100</b><div class="bar"><i id="br"></i></div><p id="sg">항목을 체크하면 다음 할 일이 보여요.</p></div></div></div></section>
+
+<section id="cmp" style="background:var(--bg)" aria-labelledby="hm"><div class="wrap">
+<h2 id="hm">기존 방식 vs 클라우드 주차 관제</h2><p class="lead">'기존 방식' = 고객 글에서 나온 불편 기준</p>
+<div class="tbl"><table><thead><tr><th scope="col">항목</th><th scope="col">기존 방식</th><th scope="col">클라우드 주차 관제</th></tr></thead><tbody>
+<tr><th scope="row">방문차 등록</th><td>경비실 호출 · 종이 대장</td><td>입주민 앱에서 미리 등록</td></tr>
+<tr><th scope="row">입주 차량 · 정기권</th><td>관리사무소 방문 · 수기 관리</td><td>관리자 웹에서 세대별 관리</td></tr>
+<tr><th scope="row">번호 인식</th><td>장비마다 다름</td><td>인식률 99% 이상 · 1초 이내</td></tr>
+<tr><th scope="row">전기차 번호판</th><td>구분 어려움</td><td>전기차 · 법인 · 외교 · 국방 번호판 인식</td></tr>
+<tr><th scope="row">고장 대응</th><td>현장 출동 기다림</td><td>장애 시 원격으로 1차 대응</td></tr>
+</tbody></table></div></div></section>
+
+<section id="faq" aria-labelledby="hf"><div class="wrap" style="max-width:860px">
+<h2 id="hf">자주 묻는 질문</h2>
+<details><summary>입주민 앱은 유료인가요?</summary><p>입주민 앱은 무료로 내려받습니다.</p></details>
+<details><summary>같은 차를 또 등록하면 어떻게 되나요?</summary><p>같은 차 번호는 중복 등록할 수 없습니다.</p></details>
+<details><summary>앱으로 차단기를 열 수 있나요?</summary><p>관리자가 허용한 경우 열 수 있고, 한 번 열면 30초 유예 시간이 있습니다.</p></details>
+<details><summary>앱이 없는 손님은요?</summary><p>입구에서 보안실을 호출하면 영상으로 확인 후 열어 드립니다.</p></details>
+<details><summary>인터넷이 꼭 필요한가요?</summary><p>500Mbps 이상 인터넷 연결이 필요합니다.</p></details>
+</div></section>
+
+<section id="contact" class="cta" aria-labelledby="ht"><div class="wrap">
+<h2 id="ht">우리 단지에 맞는 구성, 먼저 상담하세요</h2><p>기술상담</p><a class="tel" href="tel:16446440">1644-6440</a></div></section>
+</main>
+<footer><div class="wrap">포트폴리오용 프로모션 페이지 시안 · 제작 오동욱 · 사실 문장은 아이디스 클라우드 주차 관제 페이지(/kr/solutions/cps) 기준 · 대표 이미지 아이디스 · 실제 서비스 페이지 아님</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const show=n=>{['s1','s2','s3'].forEach((s,i)=>$(s).classList.toggle('on',i===n));[...$('sl').children].forEach((li,i)=>li.classList.toggle('on',i===n))};
+const d=new Date();$('dt').value=d.toISOString().slice(0,10);
+const RE=/^\d{2,3}\s?[가-힣]\s?\d{4}$/;
+$('b1').onclick=()=>{const v=$('pl').value.trim();
+ if(!RE.test(v)){$('er').textContent='차 번호 형식: 12가 3456';$('pl').focus();return}
+ $('er').textContent='';$('sm').textContent=v+' · '+$('dt').value;$('pp').textContent=v;show(1);$('b2').focus()};
+$('pl').addEventListener('keydown',e=>{if(e.key==='Enter')$('b1').click()});
+$('b2').onclick=()=>{show(2);const g=$('gt');g.classList.remove('open');$('gm').textContent='번호 인식 중…';
+ setTimeout(()=>{g.classList.add('open');$('gm').textContent='등록 차량 확인 · 차단기 열림'},700)};
+$('b3').onclick=()=>{$('pl').value='';$('gt').classList.remove('open');show(0);$('pl').focus()};
+const cbs=[...document.querySelectorAll('#cl input')];
+const msg=s=>s===100?'준비 끝 — 기술상담으로 현장 점검을 요청하세요.':s>=63?'거의 준비됨 — 남은 항목을 관리사무소 회의에서 정리하세요.':s>0?'준비 시작 — 인터넷 조건과 차량 명단부터 확인하세요.':'항목을 체크하면 다음 할 일이 보여요.';
+cbs.forEach(c=>c.onchange=()=>{const s=Math.round(cbs.filter(x=>x.checked).length/cbs.length*100);$('sc').textContent=s;$('br').style.width=s+'%';$('sg').textContent=msg(s)});
+</script>
+</body>
+</html>
